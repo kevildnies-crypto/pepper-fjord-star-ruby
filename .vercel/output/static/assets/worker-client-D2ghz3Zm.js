@@ -1,0 +1,1 @@
+function e(){return new Worker(new URL(`/assets/worker-VgldmPQd.js`,``+import.meta.url),{type:`module`})}export{e as createUnblurWorker};

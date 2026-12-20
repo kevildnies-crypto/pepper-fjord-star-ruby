@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Unblur",
+      "hasCanvas": false,
+      "bodyTextLen": 541,
+      "bodyTextHash": "6fe59d49e635778ba65708f6f20fbc92506d000d88ca2bb29ba2b87f552a5ed2",
+      "bodyTextPrefix": "ON THIS DEVICE Unblur Pull soft focus and camera shake back into",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Unblur",
+      "hasCanvas": false,
+      "bodyTextLen": 541,
+      "bodyTextHash": "6fe59d49e635778ba65708f6f20fbc92506d000d88ca2bb29ba2b87f552a5ed2",
+      "bodyTextPrefix": "ON THIS DEVICE Unblur Pull soft focus and camera shake back into",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
